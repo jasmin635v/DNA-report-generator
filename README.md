@@ -49,6 +49,7 @@ By default it summarizes the newest `reports/**/dna_report__*.txt` and writes:
 - If summarization feels “stuck”, it may just be slow (8B models on CPU can take minutes); the script prints periodic “still running …” lines while waiting.
 - To warm up / sanity-check your configured model(s): `python main.py warmup` (or use menu option "Warm up Ollama models")
 - If you see “No matching rule in rs_dict.csv”, add a matching `gt` row (or `gt=ANY`). For legacy rs_dict allele codings, you can debug with `python main.py build --allow-complement`.
+- Alternatively, just paste your report to an online LLM
 
 ## CLI (optional)
 
