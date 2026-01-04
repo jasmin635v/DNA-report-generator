@@ -7,7 +7,8 @@ from typing import Dict, List
 def normalize_genotype(a1: str, a2: str) -> str:
     a1 = (a1 or "").strip().upper()
     a2 = (a2 or "").strip().upper()
-    if not a1 or not a2 or a1 == "-" or a2 == "-":
+    # Common "no call" markers across consumer DNA exports.
+    if not a1 or not a2 or a1 in {"-", "0", "NA"} or a2 in {"-", "0", "NA"}:
         return "NA"
     return "/".join(sorted([a1, a2]))
 
@@ -36,4 +37,3 @@ def read_ancestry_calls(path: Path) -> Dict[str, Dict[str, str]]:
                 continue
             calls[rsid] = {"chrom": chrom, "pos": pos, "gt": normalize_genotype(a1, a2)}
     return calls
-
