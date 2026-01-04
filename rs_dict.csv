@@ -73,6 +73,21 @@ rs6025,Factor V Leiden (F5),Actionable Health,G/G,No Factor V Leiden variant det
 rs6025,Factor V Leiden (F5),Actionable Health,A/G,Heterozygous Factor V Leiden; increased clot risk vs baseline (context matters),Discuss if personal/family clot history
 rs6025,Factor V Leiden (F5),Actionable Health,A/A,Homozygous Factor V Leiden; higher clot risk,Especially relevant with provoking factors
 rs6025,Factor V Leiden (F5),Actionable Health,MISSING,Missing in file,Chip-dependent
+rs6025,Factor V Leiden (F5),Actionable Health,C/C,No Factor V Leiden variant detected at this marker,Absolute risk depends on context
+rs6025,Factor V Leiden (F5),Actionable Health,C/T,Heterozygous Factor V Leiden; increased clot risk vs baseline (context matters),Discuss if personal/family clot history
+rs6025,Factor V Leiden (F5),Actionable Health,T/T,Homozygous Factor V Leiden; higher clot risk,Especially relevant with provoking factors
+rs1229984,ADH1B (alcohol metabolism),Drug Metabolism,C/C,Typical alcohol metabolism at this marker,Drug response relevance indirect
+rs1229984,ADH1B (alcohol metabolism),Drug Metabolism,C/T,Faster acetaldehyde formation tendency,Lower heavy drinking tendency reported
+rs1229984,ADH1B (alcohol metabolism),Drug Metabolism,T/T,Markedly faster metabolism tendency,Rare in some groups
+rs4988235,LCT -13910C>T (lactase persistence),GI Health,G/G,Non-persistence tendency (adult lactase downregulation),Strong proxy
+rs4988235,LCT -13910C>T (lactase persistence),GI Health,A/G,Lactase persistence tendency,Strong proxy
+rs4988235,LCT -13910C>T (lactase persistence),GI Health,A/A,Lactase persistence tendency,Strong proxy
+rs28929474,SERPINA1 Pi*Z (alpha-1 antitrypsin deficiency),Pulmonary / Liver,C/C,No Pi*Z allele detected at this marker,AATD requires clinical context
+rs28929474,SERPINA1 Pi*Z (alpha-1 antitrypsin deficiency),Pulmonary / Liver,C/T,Pi*Z carrier; increased AATD risk tendency,IMPORTANT if lung/liver issues
+rs28929474,SERPINA1 Pi*Z (alpha-1 antitrypsin deficiency),Pulmonary / Liver,T/T,High AATD risk; COPD/liver disease risk increased,IMPORTANT
+rs1050829,G6PD deficiency marker (variant partner),Drug Safety,C/C,Typical at this marker,Interpret with rs1050828
+rs1050829,G6PD deficiency marker (variant partner),Drug Safety,C/T,Possible reduced function combination,Confirm if relevant
+rs1050829,G6PD deficiency marker (variant partner),Drug Safety,T/T,Increased deficiency likelihood,Confirm clinically
 
 rs1799963,Prothrombin G20210A (F2),Actionable Health,G/G,No prothrombin variant detected at this marker,Absolute risk depends on context
 rs1799963,Prothrombin G20210A (F2),Actionable Health,A/G,Heterozygous prothrombin variant; increased clot risk vs baseline (context matters),Discuss if personal/family clot history
