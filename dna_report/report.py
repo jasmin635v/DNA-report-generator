@@ -6,7 +6,7 @@ from typing import List
 
 from .ancestry import read_ancestry_calls
 from .report_dict import load_report_dict, policy_for
-from .rs_dict import load_rs_dict, pick_best_rule_detail
+from .rs_dict import load_rs_dict, pick_best_rule_detail_with_options
 from .timeutil import now_iso
 from .traits import compute_trait, has_trait
 
@@ -29,6 +29,7 @@ def build_report_text(
     report_dict_path: Path,
     *,
     generated_at: str | None = None,
+    allow_complement: bool = False,
 ) -> str:
     generated_at = generated_at or now_iso()
 
@@ -86,7 +87,9 @@ def build_report_text(
         pos = call["pos"] if call else ""
 
         rows = rs_rules.get(rsid, [])
-        rule, matched_gt, used_complement = pick_best_rule_detail(rows, gt)
+        rule, matched_gt, used_complement = pick_best_rule_detail_with_options(
+            rows, gt, allow_complement=bool(allow_complement)
+        )
 
         label = rows[0].label if rows else "(no label)"
         category = rows[0].category if rows else "Uncategorized"

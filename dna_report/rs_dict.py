@@ -63,23 +63,38 @@ def pick_best_rule_detail(rows: List[DictRow], genotype: str) -> Tuple[Optional[
 
     Returns (rule, matched_genotype, used_complement).
     """
+    return pick_best_rule_detail_with_options(rows, genotype)
+
+
+def pick_best_rule_detail_with_options(
+    rows: List[DictRow],
+    genotype: str,
+    *,
+    allow_complement: bool = False,
+) -> Tuple[Optional[DictRow], str, bool]:
+    """
+    Pick the best rule for a genotype.
+
+    Returns (rule, matched_genotype, used_complement).
+    """
     genotype = (genotype or "").strip().upper()
     if genotype != "NA":
         for r in rows:
             if r.gt == genotype:
                 return r, genotype, False
 
-        # Strand/orientation safety net:
-        # Only try complementing if the observed alleles aren't present in the rule table's allele set.
-        # This avoids guessing for palindromic cases where A<->T or C<->G flips are ambiguous.
-        gt_alleles = set(genotype.split("/")) if "/" in genotype else {genotype}
-        rule_alleles = _alleles_in_rules(rows)
-        if rule_alleles and not gt_alleles.issubset(rule_alleles):
-            comp = _complement_genotype(genotype)
-            if comp and comp != genotype:
-                for r in rows:
-                    if r.gt == comp:
-                        return r, comp, True
+        if allow_complement:
+            # Strand/orientation safety net:
+            # Only try complementing if the observed alleles aren't present in the rule table's allele set.
+            # This avoids guessing for palindromic cases where A<->T or C<->G flips are ambiguous.
+            gt_alleles = set(genotype.split("/")) if "/" in genotype else {genotype}
+            rule_alleles = _alleles_in_rules(rows)
+            if rule_alleles and not gt_alleles.issubset(rule_alleles):
+                comp = _complement_genotype(genotype)
+                if comp and comp != genotype:
+                    for r in rows:
+                        if r.gt == comp:
+                            return r, comp, True
 
         for r in rows:
             if r.gt == "ANY":
@@ -135,5 +150,5 @@ def load_rs_dict(path: Path) -> Tuple[Dict[str, List[DictRow]], List[str]]:
 
 
 def pick_best_rule(rows: List[DictRow], genotype: str) -> Optional[DictRow]:
-    rule, _, _ = pick_best_rule_detail(rows, genotype)
+    rule, _, _ = pick_best_rule_detail_with_options(rows, genotype, allow_complement=False)
     return rule

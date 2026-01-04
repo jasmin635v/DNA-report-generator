@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from dna_report.rs_dict import DictRow, load_rs_dict, pick_best_rule_detail
+from dna_report.rs_dict import DictRow, load_rs_dict, pick_best_rule_detail_with_options
 
 
 class TestRsDict(unittest.TestCase):
@@ -31,7 +31,10 @@ class TestRsDict(unittest.TestCase):
             DictRow(rsid="rsX", label="x", category="c", gt="G/G", interpretation="typical", notes=""),
         ]
 
-        rule, matched_gt, used_complement = pick_best_rule_detail(rows, "C/C")
+        rule, matched_gt, used_complement = pick_best_rule_detail_with_options(rows, "C/C", allow_complement=False)
+        self.assertIsNone(rule)
+
+        rule, matched_gt, used_complement = pick_best_rule_detail_with_options(rows, "C/C", allow_complement=True)
         self.assertIsNotNone(rule)
         self.assertTrue(used_complement)
         self.assertEqual(matched_gt, "G/G")
@@ -40,4 +43,3 @@ class TestRsDict(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

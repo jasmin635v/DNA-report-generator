@@ -21,6 +21,11 @@ def build_report_cli(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--rs-dict", type=_path, default=Path("rs_dict.csv"), help="Path to rs_dict.csv")
     parser.add_argument("--report-dict", type=_path, default=Path("report_dict.csv"), help="Path to report_dict.csv")
     parser.add_argument("--reports-dir", type=_path, default=REPORTS_DIR, help="Directory for generated reports")
+    parser.add_argument(
+        "--allow-complement",
+        action="store_true",
+        help="Allow A<->T / C<->G complement fallback matching for rs_dict genotypes (debug/legacy dicts)",
+    )
     parser.add_argument("--timestamp", type=str, default=None, help="Override timestamp tag for output filename")
     args = parser.parse_args(list(argv) if argv is not None else None)
 
@@ -36,6 +41,7 @@ def build_report_cli(argv: Optional[Sequence[str]] = None) -> int:
         dna_path=dna_path,
         rs_dict_path=Path(args.rs_dict),
         report_dict_path=Path(args.report_dict),
+        allow_complement=bool(args.allow_complement),
     )
     write_text(out_path, report_text)
     print(f"Wrote {out_path}")
@@ -100,6 +106,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     p_build.add_argument("--rs-dict", type=_path, default=Path("rs_dict.csv"))
     p_build.add_argument("--report-dict", type=_path, default=Path("report_dict.csv"))
     p_build.add_argument("--reports-dir", type=_path, default=REPORTS_DIR)
+    p_build.add_argument("--allow-complement", action="store_true")
     p_build.add_argument("--timestamp", type=str, default=None)
 
     p_sum = sub.add_parser("summarize", help="Summarize a report with Ollama")
@@ -133,6 +140,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             "--reports-dir",
             str(args.reports_dir),
         ]
+        if args.allow_complement:
+            argv2 += ["--allow-complement"]
         if args.timestamp:
             argv2 += ["--timestamp", str(args.timestamp)]
         return build_report_cli(argv2)
