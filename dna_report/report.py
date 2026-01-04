@@ -6,9 +6,9 @@ from typing import List
 
 from .ancestry import read_ancestry_calls
 from .report_dict import load_report_dict, policy_for
-from .rs_dict import load_rs_dict, pick_best_rule
+from .rs_dict import load_rs_dict, pick_best_rule_detail
 from .timeutil import now_iso
-from .traits import compute_trait
+from .traits import compute_trait, has_trait
 
 
 @dataclass
@@ -38,12 +38,16 @@ def build_report_text(
 
     lines: List[ReportLine] = []
     important: List[str] = []
+    skipped_unknown_computed: List[str] = []
 
     # 1) Computed traits: only those present in report_dict with display=1
     for key, pol in policies.items():
         if not key.startswith("COMPUTED_"):
             continue
         if not pol.display:
+            continue
+        if not has_trait(key):
+            skipped_unknown_computed.append(key)
             continue
 
         text, intrinsic_important = compute_trait(key, calls)
@@ -82,7 +86,7 @@ def build_report_text(
         pos = call["pos"] if call else ""
 
         rows = rs_rules.get(rsid, [])
-        rule = pick_best_rule(rows, gt)
+        rule, matched_gt, used_complement = pick_best_rule_detail(rows, gt)
 
         label = rows[0].label if rows else "(no label)"
         category = rows[0].category if rows else "Uncategorized"
@@ -101,6 +105,8 @@ def build_report_text(
             important_triggered = present and pol.important
         else:
             body.append(rule.interpretation)
+            if used_complement:
+                body.append(f"Notes: Matched using complement genotype {matched_gt}; verify strand/orientation if relevant.")
             if rule.notes:
                 body.append("Notes: " + rule.notes)
             important_triggered = present and pol.important
@@ -136,6 +142,10 @@ def build_report_text(
     out.append("")
 
     out.append(">>> SUMMARY (policy-driven)")
+    if skipped_unknown_computed:
+        out.append(
+            f"NOTE: Skipped {len(skipped_unknown_computed)} computed trait(s) enabled in report_dict.csv with no implementation."
+        )
     if important:
         seen = set()
         out.append("Important findings:")
@@ -169,4 +179,3 @@ def build_report_text(
     out.append("End of report.")
     out.append("============================================================")
     return "\n".join(out)
-

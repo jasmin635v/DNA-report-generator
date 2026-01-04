@@ -18,6 +18,83 @@ class DictRow:
     notes: str
 
 
+_COMPLEMENT = {"A": "T", "T": "A", "C": "G", "G": "C"}
+
+
+def _normalize_rule_gt(gt: str) -> str:
+    gt = (gt or "").strip().upper()
+    if not gt:
+        return ""
+    if gt in {"ANY", "MISSING"}:
+        return gt
+    if "/" in gt:
+        parts = [p.strip().upper() for p in gt.split("/") if p.strip()]
+        if len(parts) == 2:
+            return "/".join(sorted(parts))
+    return gt
+
+
+def _complement_genotype(gt: str) -> str:
+    parts = [p.strip().upper() for p in (gt or "").split("/") if p.strip()]
+    if len(parts) != 2:
+        return gt
+    comp = [_COMPLEMENT.get(a, a) for a in parts]
+    return "/".join(sorted(comp))
+
+
+def _alleles_in_rules(rows: List[DictRow]) -> set[str]:
+    alleles: set[str] = set()
+    for r in rows:
+        if not r.gt or r.gt in {"ANY", "MISSING"}:
+            continue
+        if "/" not in r.gt:
+            continue
+        a, b = (r.gt.split("/") + ["", ""])[:2]
+        if a:
+            alleles.add(a)
+        if b:
+            alleles.add(b)
+    return alleles
+
+
+def pick_best_rule_detail(rows: List[DictRow], genotype: str) -> Tuple[Optional[DictRow], str, bool]:
+    """
+    Pick the best rule for a genotype.
+
+    Returns (rule, matched_genotype, used_complement).
+    """
+    genotype = (genotype or "").strip().upper()
+    if genotype != "NA":
+        for r in rows:
+            if r.gt == genotype:
+                return r, genotype, False
+
+        # Strand/orientation safety net:
+        # Only try complementing if the observed alleles aren't present in the rule table's allele set.
+        # This avoids guessing for palindromic cases where A<->T or C<->G flips are ambiguous.
+        gt_alleles = set(genotype.split("/")) if "/" in genotype else {genotype}
+        rule_alleles = _alleles_in_rules(rows)
+        if rule_alleles and not gt_alleles.issubset(rule_alleles):
+            comp = _complement_genotype(genotype)
+            if comp and comp != genotype:
+                for r in rows:
+                    if r.gt == comp:
+                        return r, comp, True
+
+        for r in rows:
+            if r.gt == "ANY":
+                return r, "ANY", False
+        return None, "", False
+
+    for r in rows:
+        if r.gt == "MISSING":
+            return r, "MISSING", False
+    for r in rows:
+        if r.gt == "ANY":
+            return r, "ANY", False
+    return None, "", False
+
+
 def load_rs_dict(path: Path) -> Tuple[Dict[str, List[DictRow]], List[str]]:
     dialect = sniff_dialect(path)
     rules: Dict[str, List[DictRow]] = {}
@@ -42,7 +119,7 @@ def load_rs_dict(path: Path) -> Tuple[Dict[str, List[DictRow]], List[str]]:
                 rsid=rsid,
                 label=(row.get(fields["label"]) or "").strip() or "(no label)",
                 category=(row.get(fields.get("category", ""), "") or "").strip(),
-                gt=((row.get(fields["gt"]) or "").strip().upper()),
+                gt=_normalize_rule_gt(row.get(fields["gt"]) or ""),
                 interpretation=(row.get(fields["interpretation"]) or "").strip(),
                 notes=(row.get(fields.get("notes", ""), "") or "").strip(),
             )
@@ -58,20 +135,5 @@ def load_rs_dict(path: Path) -> Tuple[Dict[str, List[DictRow]], List[str]]:
 
 
 def pick_best_rule(rows: List[DictRow], genotype: str) -> Optional[DictRow]:
-    if genotype != "NA":
-        for r in rows:
-            if r.gt == genotype:
-                return r
-        for r in rows:
-            if r.gt == "ANY":
-                return r
-        return None
-
-    for r in rows:
-        if r.gt == "MISSING":
-            return r
-    for r in rows:
-        if r.gt == "ANY":
-            return r
-    return None
-
+    rule, _, _ = pick_best_rule_detail(rows, genotype)
+    return rule

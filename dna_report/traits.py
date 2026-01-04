@@ -132,3 +132,6 @@ def compute_trait(key: str, calls: Calls) -> Tuple[str, bool]:
         return (f"{key}: unknown computed trait key (no function).", True)
     return fn(calls)
 
+
+def has_trait(key: str) -> bool:
+    return key in TRAITS
