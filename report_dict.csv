@@ -1,0 +1,801 @@
+key,display,section,priority,important,summary_only,notes
+COMPUTED_APOE,1,Computed Traits,1,1,0,Flag if ε4 present
+COMPUTED_CYP2C19,1,Computed Traits,2,1,0,Flag if LoF alleles or mixed
+COMPUTED_HFE,1,Computed Traits,3,1,0,Flag if C282Y hom or compound het
+COMPUTED_LPA_DUAL,0,Computed Traits,4,1,0,Enable when implemented (rs10455872+rs3798220)
+COMPUTED_CLOTTING_DUAL,0,Computed Traits,5,1,0,Enable when implemented (rs6025+rs1799963)
+COMPUTED_VITD_GC_HAP,0,Computed Traits,6,0,0,Enable when implemented (rs7041+rs4588)
+COMPUTED_MTHFR_STATUS,0,Computed Traits,7,0,0,Enable when implemented (rs1801133+rs1801131)
+COMPUTED_CYP2C9_VKORC1,0,Computed Traits,8,1,0,Enable when implemented (warfarin sensitivity combo)
+COMPUTED_CAFFEINE,0,Computed Traits,9,0,0,Enable when implemented (CYP1A2+ADORA2A)
+
+rs429358,1,APOE,10,1,1,Component SNP
+rs7412,1,APOE,11,1,1,Component SNP
+rs2075650,1,Neurodegeneration,12,0,1,TOMM40 proxy (noise)
+
+rs6025,1,Actionable Health,20,1,0,Factor V Leiden
+rs1799963,1,Actionable Health,21,1,0,Prothrombin G20210A
+rs1800562,1,Actionable Health,22,1,0,HFE C282Y
+rs1799945,1,Actionable Health,23,1,0,HFE H63D
+rs9939609,1,Actionable Health,24,0,1,FTO obesity risk (mostly lifestyle)
+rs1260326,1,Actionable Health,25,0,1,GCKR triglycerides/glucose (polygenic)
+rs2200733,1,Actionable Health,26,1,0,AFib risk marker (common GWAS)
+rs1333049,1,Actionable Health,27,1,0,9p21 CAD risk marker (GWAS)
+
+rs4149056,1,Pharmacogenetics,40,1,0,SLCO1B1 statin myopathy
+rs4244285,1,Pharmacogenetics,41,1,0,CYP2C19 *2
+rs4986893,1,Pharmacogenetics,42,1,0,CYP2C19 *3
+rs12248560,1,Pharmacogenetics,43,0,0,CYP2C19 *17
+rs9923231,1,Pharmacogenetics,44,1,0,VKORC1 warfarin
+rs1799853,1,Pharmacogenetics,45,1,0,CYP2C9 *2
+rs1057910,1,Pharmacogenetics,46,1,0,CYP2C9 *3
+rs1045642,1,Pharmacogenetics,47,0,1,ABCB1 (P-gp) (variable evidence)
+rs4680,1,Pharmacogenetics,48,0,1,COMT Val158Met (not truly pharm; still popular)
+rs1799971,1,Pharmacogenetics,49,0,1,OPRM1 opioid response marker
+rs1801133,1,Pharmacogenetics,50,0,1,MTHFR C677T (not drug; keep as micronutrient)
+rs1801131,1,Pharmacogenetics,51,0,1,MTHFR A1298C
+
+rs762551,1,Stimulants,60,0,0,CYP1A2 caffeine metabolism
+rs5751876,1,Stimulants,61,0,1,ADORA2A caffeine sensitivity (often on arrays)
+rs16969968,1,Addiction,62,0,1,CHRNA5 nicotine dependence
+rs1051730,1,Addiction,63,0,1,CHRNA3 smoking quantity
+rs1229984,1,Alcohol,64,0,0,ADH1B alcohol metabolism
+rs671,1,Alcohol,65,1,0,ALDH2 flush/toxicity (if present)
+
+rs10455872,1,Cardiovascular,80,1,0,LPA
+rs3798220,1,Cardiovascular,81,1,0,LPA
+rs964184,1,Lipids,82,0,0,APOA5 triglycerides
+rs6511720,1,Lipids,83,0,0,LDLR LDL-lowering variant
+rs688,1,Lipids,84,0,1,LDLR splice marker
+rs1800588,1,Lipids,85,0,1,LIPC hepatic lipase
+rs4299376,1,Lipids,86,0,1,CETP HDL marker (common GWAS)
+rs328,1,Lipids,87,0,1,LPL variant
+rs7412,1,Lipids,88,0,1,Also APOE region; keep summary_only elsewhere
+
+rs7903146,1,Glucose,100,0,0,TCF7L2 T2D
+rs7754840,1,Glucose,101,0,1,CDKAL1 T2D (GWAS)
+rs4402960,1,Glucose,102,0,1,IGF2BP2 T2D (GWAS)
+rs13266634,1,Glucose,103,0,1,SLC30A8 beta-cell
+rs5219,1,Glucose,104,0,1,KCNJ11 insulin secretion
+rs10811661,1,Glucose,105,0,1,CDKN2A/B T2D
+rs1801282,1,Glucose,106,0,1,PPARG insulin sensitivity
+rs1260326,1,Glucose,107,0,1,GCKR
+
+rs4988235,1,Digestive,120,0,0,Lactase persistence
+rs2476601,1,Immune,121,0,1,PTPN22 autoimmunity
+rs2187668,1,Immune,122,0,1,HLA-DQ2 proxy (celiac) (often used)
+rs9271366,1,Immune,123,0,1,HLA-DQ proxy (celiac)
+rs1800450,1,Immune,124,0,1,MBL2 innate immunity
+rs1801274,1,Immune,125,0,1,FCGR2A
+rs12979860,1,Immune,126,0,1,IFNL3 proxy
+rs1050152,1,Gut,127,0,1,SLC22A4 IBD
+
+rs1800795,1,Inflammation,140,0,1,IL6 -174
+rs1205,1,Inflammation,141,0,1,CRP baseline
+rs1800629,1,Inflammation,142,0,1,TNF -308
+rs1800469,1,Inflammation,143,0,1,TGFB1
+
+rs1815739,1,Performance,160,0,0,ACTN3
+rs17602729,1,Performance,161,0,1,AMPD1
+rs1042713,1,Performance,162,0,1,ADRB2
+rs1799752,1,Performance,163,0,1,ACE I/D proxy
+rs2306604,1,Performance,164,0,1,NOS3-related marker (if present)
+
+rs10830963,1,Sleep,180,0,1,MTNR1B circadian
+rs73598374,1,Sleep,181,0,1,ADA sleep depth
+rs6265,1,Neurobiology,182,0,1,BDNF Val66Met
+rs53576,1,Behavior,183,0,1,OXTR (tiny effects)
+
+rs713598,1,Sensory,200,0,1,TAS2R38 bitter taste
+rs12913832,1,Traits,201,0,1,HERC2 eye color
+rs1800407,1,Traits,202,0,1,OCA2 eye pigmentation
+rs3827760,1,Traits,203,0,1,EDAR hair thickness
+rs17033,1,Traits,204,0,1,ABCC11 earwax
+rs885479,1,Skin,205,0,1,MC1R pigmentation
+rs1805007,1,Skin,206,0,1,MC1R sun sensitivity
+
+rs2228570,1,Micronutrients,220,0,1,VDR FokI
+rs1544410,1,Micronutrients,221,0,1,VDR BsmI
+rs731236,1,Micronutrients,222,0,1,VDR TaqI
+rs7041,1,Micronutrients,223,0,1,GC vitamin D binding
+rs4588,1,Micronutrients,224,0,1,GC vitamin D binding
+rs1801394,1,One-carbon,225,0,1,MTRR
+rs1805087,1,One-carbon,226,0,1,MTR
+rs4920037,1,One-carbon,227,0,1,SHMT1
+rs2236225,1,One-carbon,228,0,1,MTHFD1
+rs2274976,1,Micronutrients,229,0,1,PEMT choline
+rs7946,1,Micronutrients,230,0,1,PEMT
+rs1800437,1,Micronutrients,231,0,1,BCMO1 beta-carotene
+rs12934922,1,Micronutrients,232,0,1,BCMO1 vitamin A
+
+rs4880,1,Oxidative Stress,240,0,1,SOD2
+rs662,1,Oxidative Stress,241,0,1,PON1
+rs1001179,1,Oxidative Stress,242,0,1,CAT catalase
+rs1695,1,Detox,243,0,1,GSTP1/GSTM proxy
+rs1042522,1,Cell Stress,244,0,1,TP53 Arg72Pro
+
+COMPUTED_LIPIDS_SUMMARY,0,Computed Traits,10,0,0,Enable later (LDL/TG combined)
+COMPUTED_INFLAMMATION_SUMMARY,0,Computed Traits,11,0,0,Enable later (CRP+IL6+TNF)
+COMPUTED_DIABETES_SUMMARY,0,Computed Traits,12,0,0,Enable later (TCF7L2+others)
+COMPUTED_SLEEP_SUMMARY,0,Computed Traits,13,0,0,Enable later (MTNR1B+ADA)
+COMPUTED_STRESS_RESPONSE,0,Computed Traits,14,0,0,Enable later (COMT+BDNF)
+
+rs6265,1,Neurobiology,300,0,1,BDNF Val66Met
+rs4680,1,Neurobiology,301,0,1,COMT Val158Met
+rs53576,1,Behavior,302,0,1,OXTR
+rs6311,1,Neurobiology,303,0,1,HTR2A
+rs6313,1,Neurobiology,304,0,1,HTR2A linked marker
+rs25531,0,Neurobiology,305,0,1,SLC6A4 triallelic proxy (often missing)
+
+rs1800497,1,Neurobiology,310,0,1,ANKK1/DRD2 Taq1A
+rs1076560,1,Neurobiology,311,0,1,DRD2 splicing
+rs1800955,1,Neurobiology,312,0,1,DRD4 promoter
+
+rs9340799,1,Hormones,320,0,1,ESR1
+rs2234693,1,Hormones,321,0,1,ESR1
+rs6152,1,Hormones,322,0,1,AR androgen receptor proxy
+rs523349,1,Hormones,323,0,1,SRD5A2
+
+rs9939609,1,Metabolism,330,0,1,FTO obesity GWAS
+rs1121980,1,Metabolism,331,0,1,FTO linked
+rs17817449,1,Metabolism,332,0,1,FTO linked
+
+rs373863828,0,Metabolism,333,0,0,CREBRF Polynesian obesity variant (usually absent)
+
+rs1801278,1,Metabolism,334,0,1,IRS1 insulin signaling
+rs2943641,1,Metabolism,335,0,1,IRS1 linked
+rs7202877,1,Metabolism,336,0,1,BCAR1 glucose response
+
+rs12535708,1,Blood Pressure,350,0,1,ATP2B1 GWAS
+rs2681492,1,Blood Pressure,351,0,1,ATP2B1 GWAS
+rs16998073,1,Blood Pressure,352,0,1,FGF5 GWAS
+rs17367504,1,Blood Pressure,353,0,1,MTHFR region BP GWAS
+
+rs1801131,1,One-carbon,360,0,1,MTHFR A1298C
+rs1801133,1,One-carbon,361,0,1,MTHFR C677T
+rs1805087,1,One-carbon,362,0,1,MTR
+rs1801394,1,One-carbon,363,0,1,MTRR
+
+rs1057910,1,Drug Metabolism,380,1,0,CYP2C9 *3
+rs1799853,1,Drug Metabolism,381,1,0,CYP2C9 *2
+rs776746,1,Drug Metabolism,382,0,1,CYP3A5 *3 (tacrolimus)
+rs2242480,1,Drug Metabolism,383,0,1,CYP3A4 proxy
+rs4149056,1,Drug Metabolism,384,1,0,SLCO1B1 statins
+rs1128503,1,Drug Metabolism,385,0,1,ABCB1
+
+rs2069514,1,Detoxification,400,0,1,NAT2
+rs1799930,1,Detoxification,401,0,1,NAT2
+rs1799931,1,Detoxification,402,0,1,NAT2
+rs1041983,1,Detoxification,403,0,1,NAT2
+
+rs1695,1,Detoxification,410,0,1,GSTP1
+rs4880,1,Oxidative Stress,411,0,1,SOD2
+rs662,1,Oxidative Stress,412,0,1,PON1
+rs1001179,1,Oxidative Stress,413,0,1,CAT
+
+rs2476601,1,Autoimmunity,430,0,1,PTPN22
+rs6897932,1,Autoimmunity,431,0,1,IL7R
+rs2104286,1,Autoimmunity,432,0,1,IL2RA
+rs3024505,1,Autoimmunity,433,0,1,IL10
+
+rs3827760,1,Anthropometry,450,0,1,EDAR
+rs12913832,1,Anthropometry,451,0,1,HERC2
+rs1800407,1,Anthropometry,452,0,1,OCA2
+rs885479,1,Anthropometry,453,0,1,MC1R
+rs1805007,1,Anthropometry,454,0,1,MC1R
+
+rs17033,1,Traits,470,0,1,ABCC11 earwax
+rs713598,1,Traits,471,0,1,TAS2R38 bitter taste
+rs1726866,1,Traits,472,0,1,TAS2R38 linked
+
+COMPUTED_MUSCLE_SUMMARY,0,Computed Traits,500,0,0,Enable later (ACTN3+AMPD1)
+COMPUTED_BONE_SUMMARY,0,Computed Traits,501,0,0,Enable later (VDR+COL1A1)
+COMPUTED_NEURO_SUMMARY,0,Computed Traits,502,0,0,Enable later (BDNF+COMT+SLC6A4)
+COMPUTED_CARDIO_GWAS,0,Computed Traits,503,0,0,Enable later (9p21+AFib)
+
+rs1801282,1,Metabolism,510,0,1,PPARG insulin sensitivity
+rs1260326,1,Metabolism,511,0,1,GCKR glucose/TG
+rs2954029,1,Metabolism,512,0,1,TRIB1 lipid GWAS
+rs174546,1,Metabolism,513,0,1,FADS1 fatty acid metabolism
+
+rs646776,1,Cardiovascular,520,0,1,CELSR2 cholesterol GWAS
+rs9818870,1,Cardiovascular,521,0,1,MRAS CAD GWAS
+rs1746048,1,Cardiovascular,522,0,1,CXCL12 CAD GWAS
+rs2259816,1,Cardiovascular,523,0,1,HNF1A CAD-related GWAS
+
+rs11613352,1,Liver,540,0,1,HSD17B13 liver fat/protection
+rs738409,1,Liver,541,1,0,PNPLA3 fatty liver
+rs58542926,1,Liver,542,1,0,TM6SF2 fatty liver
+rs641738,1,Liver,543,0,1,MBOAT7 liver fat
+
+rs1800561,1,Hematology,560,0,1,HFE S65C
+rs3811647,1,Hematology,561,0,1,TF transferrin
+rs1799852,1,Hematology,562,0,1,ALAS2 proxy
+
+rs9349379,1,Vascular,580,0,1,EDN1 vascular tone
+rs3918226,1,Vascular,581,0,1,NOS3 promoter
+rs5186,1,Vascular,582,0,1,AGTR1 angiotensin receptor
+
+rs1004467,1,Endocrine,600,0,1,CYP17A1 steroid synthesis
+rs6195,1,Endocrine,601,0,1,NR3C1 glucocorticoid receptor
+rs6198,1,Endocrine,602,0,1,NR3C1 glucocorticoid receptor
+rs2486758,1,Endocrine,603,0,1,CYP19A1 aromatase
+
+rs1219648,1,Fertility,620,0,1,FGFR2 estrogen-related
+rs2981582,1,Fertility,621,0,1,FGFR2 linked
+rs2046210,1,Fertility,622,0,1,ESR1 region
+
+rs1051730,1,Respiratory,640,0,1,CHRNA3 lung function proxy
+rs13118928,1,Respiratory,641,0,1,HHIP lung function
+rs2070600,1,Respiratory,642,0,1,AGER lung disease
+
+rs1042725,1,Growth,660,0,1,HMGA2 height
+rs7837688,1,Growth,661,0,1,LCORL height
+rs724016,1,Growth,662,0,1,ZBTB38 height
+
+rs429358,1,Aging,680,1,1,APOE region aging
+rs2075650,1,Aging,681,0,1,TOMM40 aging proxy
+rs2736100,1,Aging,682,0,1,TERT telomere length
+
+rs2070744,1,Blood Pressure,700,0,1,NOS3 promoter
+rs16998073,1,Blood Pressure,701,0,1,FGF5
+rs11191548,1,Blood Pressure,702,0,1,CYP17A1 region
+
+COMPUTED_MUSCLE_SUMMARY,0,Computed Traits,500,0,0,Enable later (ACTN3+AMPD1)
+COMPUTED_BONE_SUMMARY,0,Computed Traits,501,0,0,Enable later (VDR+COL1A1)
+COMPUTED_NEURO_SUMMARY,0,Computed Traits,502,0,0,Enable later (BDNF+COMT+SLC6A4)
+COMPUTED_CARDIO_GWAS,0,Computed Traits,503,0,0,Enable later (9p21+AFib)
+
+rs1801282,1,Metabolism,510,0,1,PPARG insulin sensitivity
+rs1260326,1,Metabolism,511,0,1,GCKR glucose/TG
+rs2954029,1,Metabolism,512,0,1,TRIB1 lipid GWAS
+rs174546,1,Metabolism,513,0,1,FADS1 fatty acid metabolism
+
+rs646776,1,Cardiovascular,520,0,1,CELSR2 cholesterol GWAS
+rs9818870,1,Cardiovascular,521,0,1,MRAS CAD GWAS
+rs1746048,1,Cardiovascular,522,0,1,CXCL12 CAD GWAS
+rs2259816,1,Cardiovascular,523,0,1,HNF1A CAD-related GWAS
+
+rs11613352,1,Liver,540,0,1,HSD17B13 liver fat/protection
+rs738409,1,Liver,541,1,0,PNPLA3 fatty liver
+rs58542926,1,Liver,542,1,0,TM6SF2 fatty liver
+rs641738,1,Liver,543,0,1,MBOAT7 liver fat
+
+rs1800561,1,Hematology,560,0,1,HFE S65C
+rs3811647,1,Hematology,561,0,1,TF transferrin
+rs1799852,1,Hematology,562,0,1,ALAS2 proxy
+
+rs9349379,1,Vascular,580,0,1,EDN1 vascular tone
+rs3918226,1,Vascular,581,0,1,NOS3 promoter
+rs5186,1,Vascular,582,0,1,AGTR1 angiotensin receptor
+
+rs1004467,1,Endocrine,600,0,1,CYP17A1 steroid synthesis
+rs6195,1,Endocrine,601,0,1,NR3C1 glucocorticoid receptor
+rs6198,1,Endocrine,602,0,1,NR3C1 glucocorticoid receptor
+rs2486758,1,Endocrine,603,0,1,CYP19A1 aromatase
+
+rs1219648,1,Fertility,620,0,1,FGFR2 estrogen-related
+rs2981582,1,Fertility,621,0,1,FGFR2 linked
+rs2046210,1,Fertility,622,0,1,ESR1 region
+
+rs1051730,1,Respiratory,640,0,1,CHRNA3 lung function proxy
+rs13118928,1,Respiratory,641,0,1,HHIP lung function
+rs2070600,1,Respiratory,642,0,1,AGER lung disease
+
+rs1042725,1,Growth,660,0,1,HMGA2 height
+rs7837688,1,Growth,661,0,1,LCORL height
+rs724016,1,Growth,662,0,1,ZBTB38 height
+
+rs429358,1,Aging,680,1,1,APOE region aging
+rs2075650,1,Aging,681,0,1,TOMM40 aging proxy
+rs2736100,1,Aging,682,0,1,TERT telomere length
+
+rs2070744,1,Blood Pressure,700,0,1,NOS3 promoter
+rs16998073,1,Blood Pressure,701,0,1,FGF5
+rs11191548,1,Blood Pressure,702,0,1,CYP17A1 region
+
+rs1121980,1,Metabolism,1100,0,1,FTO linked
+rs17817449,1,Metabolism,1101,0,1,FTO linked
+rs3751812,1,Metabolism,1102,0,1,FTO linked
+
+rs10757278,1,Cardiovascular,1120,0,1,9p21 CAD GWAS
+rs2383206,1,Cardiovascular,1121,0,1,9p21 CAD GWAS
+rs2383207,1,Cardiovascular,1122,0,1,9p21 CAD GWAS
+
+rs1800561,1,Iron / Hematology,1140,0,1,HFE S65C
+rs3811647,1,Iron / Hematology,1141,0,1,TF transferrin
+rs7385804,1,Iron / Hematology,1142,0,1,TFR2
+
+rs11065987,1,Blood Pressure,1160,0,1,ATP2B1 GWAS
+rs2681472,1,Blood Pressure,1161,0,1,ATP2B1 GWAS
+rs11191548,1,Blood Pressure,1162,0,1,CYP17A1 BP GWAS
+
+rs1800469,1,Inflammation,1180,0,1,TGFB1
+rs1143634,1,Inflammation,1181,0,1,IL1B
+rs16944,1,Inflammation,1182,0,1,IL1B promoter
+
+rs13208776,1,Autoimmunity,1200,0,1,IL12B GWAS
+rs6897932,1,Autoimmunity,1201,0,1,IL7R
+rs2104286,1,Autoimmunity,1202,0,1,IL2RA
+
+rs1344706,1,Neuropsychiatric,1220,0,1,ZNF804A schizophrenia GWAS
+rs1006737,1,Neuropsychiatric,1221,0,1,CACNA1C mood GWAS
+rs4765905,1,Neuropsychiatric,1222,0,1,ANK3 mood GWAS
+
+rs334558,1,Neurodegeneration,1240,0,1,GSK3B
+rs10508649,1,Neurodegeneration,1241,0,1,MAPT region
+
+rs1057910,1,Drug Metabolism,1260,1,0,CYP2C9 *3
+rs776746,1,Drug Metabolism,1261,0,1,CYP3A5 *3
+rs4149056,1,Drug Metabolism,1262,1,0,SLCO1B1
+
+rs1041983,1,Detoxification,1280,0,1,NAT2
+rs1799931,1,Detoxification,1281,0,1,NAT2
+rs1801280,1,Detoxification,1282,0,1,NQO1
+
+rs13266634,1,Pancreas,1300,0,1,SLC30A8
+rs5219,1,Pancreas,1301,0,1,KCNJ11
+
+rs2241766,1,Adipokines,1320,0,1,ADIPOQ
+rs266729,1,Adipokines,1321,0,1,ADIPOQ promoter
+
+rs1800498,1,Pain,1340,0,1,DRD2 linked
+rs6746030,1,Pain,1341,0,1,SCN9A pain sensitivity
+
+rs3827760,1,Hair / Teeth,1360,0,1,EDAR
+rs1998076,1,Hair / Teeth,1361,0,1,WNT10A
+
+rs1042713,1,Cardio / Exercise,1380,0,1,ADRB2
+rs1042714,1,Cardio / Exercise,1381,0,1,ADRB2
+rs2010963,1,Angiogenesis,1382,0,1,VEGFA
+
+rs2736100,1,Aging,1400,0,1,TERT
+rs1925666,1,Aging,1401,0,1,FOXO3 longevity GWAS
+
+rs1805007,1,Skin Cancer Risk,1420,0,1,MC1R
+rs1805008,1,Skin Cancer Risk,1421,0,1,MC1R
+rs1805009,1,Skin Cancer Risk,1422,0,1,MC1R
+
+rs3764261,1,Lipids,1440,0,1,CETP
+rs708272,1,Lipids,1441,0,1,CETP
+
+rs10455872,1,Cardiovascular,1460,1,0,LPA
+rs3798220,1,Cardiovascular,1461,1,0,LPA
+
+rs2075650,1,Mitochondria,1480,0,1,TOMM40
+rs470737,1,Mitochondria,1481,0,1,TFAM
+
+rs2070803,1,Kidney / Electrolytes,1600,0,1,SLC12A3 Gitelman-like GWAS
+rs10177833,1,Kidney / Electrolytes,1601,0,1,KCNJ1 potassium handling
+rs13333226,1,Kidney / Electrolytes,1602,0,1,UMOD sodium handling
+
+rs5985,1,Coagulation,1620,0,1,F13A1 clot stability
+rs1137933,1,Coagulation,1621,0,1,F12 contact pathway
+rs1799889,1,Coagulation,1622,0,1,PAI-1 promoter
+
+rs2108622,1,Hematology,1640,0,1,CYP4F2 vitamin K metabolism
+rs3173798,1,Hematology,1641,0,1,HBS1L erythrocytes
+rs66650371,1,Hematology,1642,0,1,HBS1L-MYB region
+
+rs3736228,1,Bone Density,1660,0,1,LRP5 osteoporosis GWAS
+rs7524102,1,Bone Density,1661,0,1,SP7 osteoblast differentiation
+rs1800012,1,Bone Density,1662,0,1,COL1A1 Sp1 site
+
+rs12722,1,Connective Tissue,1680,0,1,COL5A1 tendon/ligament
+rs1800255,1,Connective Tissue,1681,0,1,COL3A1 collagen
+rs1042073,1,Connective Tissue,1682,0,1,MMP3 matrix remodeling
+
+rs4253778,1,Muscle / Endurance,1700,0,1,PPARGC1A endurance GWAS
+rs8192678,1,Muscle / Endurance,1701,0,1,PPARGC1A Gly482Ser
+rs1049434,1,Muscle / Injury,1702,0,1,CKM muscle damage
+
+rs2254298,1,Neurodevelopment,1720,0,1,OXTR social behavior GWAS
+rs13282783,1,Neurodevelopment,1721,0,1,RELN brain development
+rs2710102,1,Neurodevelopment,1722,0,1,CNTNAP2 language development
+
+rs7294919,1,Cognition,1740,0,1,HMGA2 brain volume GWAS
+rs4680,1,Cognition,1741,0,1,COMT (already elsewhere; keep summary_only)
+
+rs174583,1,Lipid Metabolism,1760,0,1,FADS2 fatty acid metabolism
+rs174547,1,Lipid Metabolism,1761,0,1,FADS1 linked
+
+rs3817334,1,Thyroid,1780,0,1,TSHR autoimmune thyroid GWAS
+rs1991517,1,Thyroid,1781,0,1,PDE8B TSH regulation
+
+rs10489202,1,Reproduction,1800,0,1,FSHR ovarian response
+rs6166,1,Reproduction,1801,0,1,FSHR linked
+rs1008805,1,Reproduction,1802,0,1,ESR2 estrogen receptor beta
+
+rs2740574,1,Pregnancy,1820,0,1,CYP3A4 pregnancy metabolism
+rs3025039,1,Pregnancy / Vascular,1821,0,1,VEGFA placental vascularization
+
+rs4779584,1,Cancer GWAS,1840,0,1,SMAD7 colorectal cancer GWAS
+rs3802842,1,Cancer GWAS,1841,0,1,11q23 colorectal cancer GWAS
+rs6983267,1,Cancer GWAS,1842,0,1,8q24 cancer (duplicate ok)
+
+rs401681,1,Aging / Cancer,1860,0,1,TERT-CLPTM1L region
+rs2736098,1,Aging / Cancer,1861,0,1,TERT region
+
+rs11191580,1,Blood Pressure,1880,0,1,CYP17A1 linked
+rs932764,1,Blood Pressure,1881,0,1,PLCE1 BP GWAS
+
+rs1346044,1,Vision,1900,0,1,OPN1MW color vision proxy
+rs11004085,1,Hearing,1901,0,1,GJB2 hearing loss proxy
+rs3751385,1,Hearing,1902,0,1,POU4F3 hearing GWAS
+
+rs9930506,1,Energy Balance,1920,0,1,MC4R linked
+rs10146997,1,Energy Balance,1921,0,1,BDNF appetite GWAS
+
+rs1050450,1,Oxidative Stress,1940,0,1,GPX1
+rs4880,1,Oxidative Stress,1941,0,1,SOD2 (duplicate ok)
+
+rs3025058,1,Inflammation,1960,0,1,MMP3 promoter
+rs1800871,1,Inflammation,1961,0,1,IL10 linked
+rs1143634,1,Inflammation,1962,0,1,IL1B
+
+rs9939609,1,Obesity GWAS,1980,0,1,FTO (duplicate ok)
+rs8050136,1,Obesity GWAS,1981,0,1,FTO linked
+
+rs3812718,1,Pharmacogenetics,2000,1,0,SCN1A sodium channel; carbamazepine/phenytoin dose sensitivity signal
+rs1800498,1,Pharmacogenetics,2001,0,1,DRD2 linked; pain/opioid response context
+rs1799998,1,Pharmacogenetics,2002,0,1,ACE2 region GWAS (weak); avoid over-interpreting
+rs1051740,1,Pharmacogenetics,2003,0,1,EPHX1 detox; variable evidence
+rs2231142,1,Pharmacogenetics,2004,1,0,ABCG2 transporter; urate/allopurinol/rosuvastatin handling marker
+rs2231137,1,Pharmacogenetics,2005,0,1,ABCG2 linked transporter marker
+rs2306283,1,Pharmacogenetics,2006,0,1,SLCO1B1 transporter marker (non-*5); drug transport modifier
+rs4149056,1,Pharmacogenetics,2007,1,1,SLCO1B1 *5 statin myopathy (duplicate ok; keep one summary_only elsewhere)
+rs2032582,1,Pharmacogenetics,2008,0,1,ABCB1 transporter tri-allelic locus (often messy on chips)
+rs1128503,1,Pharmacogenetics,2009,0,1,ABCB1 transporter (duplicate ok)
+rs1045642,1,Pharmacogenetics,2010,0,1,ABCB1 transporter (duplicate ok)
+
+rs9923231,1,Anticoagulation,2020,1,0,VKORC1 warfarin sensitivity (duplicate ok)
+rs7294,1,Anticoagulation,2021,0,1,VKORC1 linked marker (often used)
+rs2108622,1,Anticoagulation,2022,1,0,CYP4F2 vitamin K oxidation; warfarin dose modifier (already later; duplicate ok)
+rs1057910,1,Anticoagulation,2023,1,0,CYP2C9 *3 (duplicate ok)
+rs1799853,1,Anticoagulation,2024,1,0,CYP2C9 *2 (duplicate ok)
+
+rs4149056,1,Statins,2040,1,0,SLCO1B1 *5 statin myopathy risk
+rs2306283,1,Statins,2041,0,1,SLCO1B1 transporter modifier
+rs2231142,1,Statins,2042,0,1,ABCG2; rosuvastatin exposure marker
+rs2032582,1,Statins,2043,0,1,ABCB1; transporter context (variable)
+rs1045642,1,Statins,2044,0,1,ABCB1; transporter context (variable)
+
+rs1801280,1,Detoxification,2060,0,1,NQO1 detox; oxidative stress/drug handling marker (you already have it elsewhere)
+rs1050450,1,Detoxification,2061,0,1,GPX1 antioxidant enzyme (duplicate ok)
+rs1695,1,Detoxification,2062,0,1,GSTP1 detox (duplicate ok)
+rs662,1,Detoxification,2063,0,1,PON1 organophosphate detox proxy (duplicate ok)
+rs854560,1,Detoxification,2064,0,1,PON1 linked; pesticide sensitivity proxy (often on arrays)
+rs1800566,1,Metabolic,2065,0,1,SLC30A8 beta-cell (duplicate ok)
+
+rs1800469,1,Inflammation,2080,0,1,TGFB1 (duplicate ok)
+rs1143634,1,Inflammation,2081,0,1,IL1B (duplicate ok)
+rs16944,1,Inflammation,2082,0,1,IL1B promoter (duplicate ok)
+rs3024505,1,Inflammation,2083,0,1,IL10 (already listed under autoimmunity; duplicate ok)
+rs1800629,1,Inflammation,2084,0,1,TNF -308 (duplicate ok)
+rs1205,1,Inflammation,2085,0,1,CRP baseline (duplicate ok)
+rs1800795,1,Inflammation,2086,0,1,IL6 -174 (duplicate ok)
+
+rs2736100,1,Aging,2100,0,1,TERT telomere length (duplicate ok)
+rs401681,1,Aging,2101,0,1,TERT-CLPTM1L region aging/cancer GWAS (duplicate ok)
+rs2736098,1,Aging,2102,0,1,TERT region (duplicate ok)
+rs1925666,1,Aging,2103,0,1,FOXO3 longevity GWAS (duplicate ok)
+rs1042522,1,Aging,2104,0,1,TP53 Arg72Pro (duplicate ok)
+
+rs738409,1,Liver,2120,1,0,PNPLA3 fatty liver (duplicate ok)
+rs58542926,1,Liver,2121,1,0,TM6SF2 fatty liver (duplicate ok)
+rs641738,1,Liver,2122,0,1,MBOAT7 liver fat (duplicate ok)
+rs72613567,0,Liver,2123,0,0,HSD17B13 splice protective variant (indel; often absent)
+rs11613352,1,Liver,2124,0,1,HSD17B13 protection marker (duplicate ok)
+
+rs1800562,1,Iron / Hematology,2140,1,0,HFE C282Y (duplicate ok)
+rs1799945,1,Iron / Hematology,2141,1,0,HFE H63D (duplicate ok)
+rs1800561,1,Iron / Hematology,2142,0,1,HFE S65C (duplicate ok)
+rs3811647,1,Iron / Hematology,2143,0,1,TF transferrin (duplicate ok)
+rs855791,1,Iron / Hematology,2144,0,1,TMPRSS6 iron regulation GWAS (common on arrays)
+rs1799852,1,Iron / Hematology,2145,0,1,ALAS2 proxy (duplicate ok)
+
+rs1333049,1,Cardiovascular,2160,1,0,9p21 CAD GWAS (duplicate ok)
+rs10757278,1,Cardiovascular,2161,0,1,9p21 CAD GWAS (duplicate ok)
+rs2383206,1,Cardiovascular,2162,0,1,9p21 CAD GWAS (duplicate ok)
+rs2383207,1,Cardiovascular,2163,0,1,9p21 CAD GWAS (duplicate ok)
+rs2200733,1,Cardiovascular,2164,1,0,AFib GWAS (duplicate ok)
+rs646776,1,Cardiovascular,2165,0,1,CELSR2/PSRC1 cholesterol GWAS (duplicate ok)
+rs9818870,1,Cardiovascular,2166,0,1,MRAS CAD GWAS (duplicate ok)
+rs1746048,1,Cardiovascular,2167,0,1,CXCL12 CAD GWAS (duplicate ok)
+rs2259816,1,Cardiovascular,2168,0,1,HNF1A CAD-related GWAS (duplicate ok)
+rs9349379,1,Cardiovascular,2169,0,1,EDN1 vascular tone marker (duplicate ok)
+
+rs5186,1,Blood Pressure,2180,0,1,AGTR1 angiotensin receptor (duplicate ok)
+rs16998073,1,Blood Pressure,2181,0,1,FGF5 BP GWAS (duplicate ok)
+rs17367504,1,Blood Pressure,2182,0,1,MTHFR region BP GWAS (duplicate ok)
+rs11191548,1,Blood Pressure,2183,0,1,CYP17A1 region BP GWAS (duplicate ok)
+rs2681492,1,Blood Pressure,2184,0,1,ATP2B1 GWAS (duplicate ok)
+rs12535708,1,Blood Pressure,2185,0,1,ATP2B1 GWAS (duplicate ok)
+rs11065987,1,Blood Pressure,2186,0,1,ATP2B1 GWAS (duplicate ok)
+
+rs7903146,1,Diabetes,2200,0,0,TCF7L2 T2D (duplicate ok)
+rs7754840,1,Diabetes,2201,0,1,CDKAL1 T2D GWAS (duplicate ok)
+rs4402960,1,Diabetes,2202,0,1,IGF2BP2 T2D GWAS (duplicate ok)
+rs10811661,1,Diabetes,2203,0,1,CDKN2A/B T2D GWAS (duplicate ok)
+rs5219,1,Diabetes,2204,0,1,KCNJ11 insulin secretion (duplicate ok)
+rs1801282,1,Diabetes,2205,0,1,PPARG insulin sensitivity (duplicate ok)
+rs1260326,1,Diabetes,2206,0,1,GCKR glucose/TG (duplicate ok)
+rs7202877,1,Diabetes,2207,0,1,BCAR1 glucose response (duplicate ok)
+
+rs10455872,1,Lipids,2220,1,0,LPA (duplicate ok)
+rs3798220,1,Lipids,2221,1,0,LPA (duplicate ok)
+rs964184,1,Lipids,2222,0,1,APOA5 triglycerides (duplicate ok)
+rs6511720,1,Lipids,2223,0,1,LDLR LDL marker (duplicate ok)
+rs688,1,Lipids,2224,0,1,LDLR splice marker (duplicate ok)
+rs1800588,1,Lipids,2225,0,1,LIPC (duplicate ok)
+rs4299376,1,Lipids,2226,0,1,CETP HDL marker (duplicate ok)
+rs3764261,1,Lipids,2227,0,1,CETP HDL marker (you already list later)
+rs708272,1,Lipids,2228,0,1,CETP TaqIB (you list later)
+rs328,1,Lipids,2229,0,1,LPL variant (duplicate ok)
+rs2954029,1,Lipids,2230,0,1,TRIB1 lipid GWAS (duplicate ok)
+rs174546,1,Lipids,2231,0,1,FADS1 fatty acid metabolism (duplicate ok)
+rs174583,1,Lipids,2232,0,1,FADS2 fatty acid metabolism (duplicate ok)
+
+rs4988235,1,Gastrointestinal,2250,0,0,Lactase persistence (duplicate ok)
+rs1050152,1,Gastrointestinal,2251,0,1,SLC22A4 IBD (duplicate ok)
+rs12979860,1,Immune,2252,0,1,IFNL3 proxy (hep C clearance response marker)
+rs2476601,1,Immune,2253,0,1,PTPN22 autoimmunity (duplicate ok)
+rs6897932,1,Immune,2254,0,1,IL7R autoimmunity (duplicate ok)
+rs2104286,1,Immune,2255,0,1,IL2RA autoimmunity (duplicate ok)
+rs2187668,1,Immune,2256,0,1,HLA-DQ2 proxy (celiac) (duplicate ok)
+rs9271366,1,Immune,2257,0,1,HLA-DQ proxy (celiac) (duplicate ok)
+rs1800450,1,Immune,2258,0,1,MBL2 innate immunity (duplicate ok)
+rs1801274,1,Immune,2259,0,1,FCGR2A immune response marker (duplicate ok)
+
+rs2070600,1,Respiratory,2280,0,1,AGER lung disease GWAS (duplicate ok)
+rs13118928,1,Respiratory,2281,0,1,HHIP lung function GWAS (duplicate ok)
+rs1051730,1,Respiratory,2282,0,1,CHRNA3 lung function proxy (duplicate ok)
+rs7216389,1,Respiratory,2283,0,1,ORMDL3 asthma locus (common GWAS)
+rs6967330,1,Respiratory,2284,0,1,CDHR3 asthma exacerbations (common GWAS)
+
+rs6265,1,Neurobiology,2300,0,1,BDNF Val66Met (duplicate ok)
+rs4680,1,Neurobiology,2301,0,1,COMT Val158Met (duplicate ok)
+rs6311,1,Neurobiology,2302,0,1,HTR2A (duplicate ok)
+rs6313,1,Neurobiology,2303,0,1,HTR2A linked (duplicate ok)
+rs1800497,1,Neurobiology,2304,0,1,ANKK1/DRD2 Taq1A (duplicate ok)
+rs1076560,1,Neurobiology,2305,0,1,DRD2 splicing (duplicate ok)
+rs1800955,1,Neurobiology,2306,0,1,DRD4 promoter (duplicate ok)
+
+rs10830963,1,Sleep,2320,0,1,MTNR1B circadian (duplicate ok)
+rs73598374,1,Sleep,2321,0,1,ADA sleep depth (duplicate ok)
+
+rs12722,1,Connective Tissue,2340,0,1,COL5A1 tendon/ligament (duplicate ok)
+rs1800255,1,Connective Tissue,2341,0,1,COL3A1 collagen (duplicate ok)
+rs1042073,1,Connective Tissue,2342,0,1,MMP3 matrix remodeling (duplicate ok)
+rs1800012,1,Bone Density,2343,0,1,COL1A1 Sp1 site (duplicate ok)
+rs3736228,1,Bone Density,2344,0,1,LRP5 osteoporosis GWAS (duplicate ok)
+rs7524102,1,Bone Density,2345,0,1,SP7 osteoblast differentiation (duplicate ok)
+
+rs2228570,1,Micronutrients,2360,0,1,VDR FokI (duplicate ok)
+rs1544410,1,Micronutrients,2361,0,1,VDR BsmI (duplicate ok)
+rs731236,1,Micronutrients,2362,0,1,VDR TaqI (duplicate ok)
+rs7041,1,Micronutrients,2363,0,1,GC vitamin D binding (duplicate ok)
+rs4588,1,Micronutrients,2364,0,1,GC vitamin D binding (duplicate ok)
+rs2274976,1,Micronutrients,2365,0,1,PEMT choline (duplicate ok)
+rs7946,1,Micronutrients,2366,0,1,PEMT (duplicate ok)
+rs1800437,1,Micronutrients,2367,0,1,BCMO1 beta-carotene (duplicate ok)
+rs12934922,1,Micronutrients,2368,0,1,BCMO1 vitamin A (duplicate ok)
+rs4920037,1,One-carbon,2369,0,1,SHMT1 (duplicate ok)
+rs2236225,1,One-carbon,2370,0,1,MTHFD1 (duplicate ok)
+
+rs4880,1,Oxidative Stress,2390,0,1,SOD2 (duplicate ok)
+rs1001179,1,Oxidative Stress,2391,0,1,CAT catalase (duplicate ok)
+rs662,1,Oxidative Stress,2392,0,1,PON1 (duplicate ok)
+rs1050450,1,Oxidative Stress,2393,0,1,GPX1 (duplicate ok)
+rs1801280,1,Oxidative Stress,2394,0,1,NQO1 detox/oxidative stress (duplicate ok)
+
+rs885479,1,Skin,2410,0,1,MC1R pigmentation (duplicate ok)
+rs1805007,1,Skin,2411,0,1,MC1R sun sensitivity (duplicate ok)
+rs1805008,1,Skin,2412,0,1,MC1R pigmentation/sun sensitivity (common)
+rs1805009,1,Skin,2413,0,1,MC1R linked pigmentation (common)
+rs12913832,1,Traits,2414,0,1,HERC2 eye color (duplicate ok)
+rs1800407,1,Traits,2415,0,1,OCA2 eye pigmentation (duplicate ok)
+rs3827760,1,Traits,2416,0,1,EDAR hair thickness (duplicate ok)
+rs17033,1,Traits,2417,0,1,ABCC11 earwax (duplicate ok)
+rs713598,1,Traits,2418,0,1,TAS2R38 bitter taste (duplicate ok)
+rs1726866,1,Traits,2419,0,1,TAS2R38 linked (duplicate ok)
+
+rs2231142,1,Gout / Uric Acid,2440,1,0,ABCG2 urate handling; gout risk marker
+rs734553,1,Gout / Uric Acid,2441,0,1,SLC2A9 urate GWAS (common on arrays)
+rs16890979,1,Gout / Uric Acid,2442,0,1,SLC2A9 urate GWAS (common)
+rs505802,1,Gout / Uric Acid,2443,0,1,SLC22A12 (URAT1) urate GWAS (often on arrays)
+
+rs2476601,1,Celiac / Autoimmune,2460,0,1,PTPN22 autoimmunity (duplicate ok)
+rs2187668,1,Celiac / Autoimmune,2461,0,1,HLA-DQ2 proxy (celiac) (duplicate ok)
+rs9271366,1,Celiac / Autoimmune,2462,0,1,HLA-DQ proxy (celiac) (duplicate ok)
+
+rs3745274,1,Drug Metabolism,2480,0,1,CYP2B6 *6 component (efavirenz/methadone signal; chip-dependent)
+rs2279343,1,Drug Metabolism,2481,0,1,CYP2B6 marker (often paired with rs3745274)
+rs3892097,1,Drug Metabolism,2482,1,0,CYP2D6 *4 (many arrays include; star calling still multi-variant)
+rs1065852,1,Drug Metabolism,2483,1,0,CYP2D6 *10 (common; star calling still multi-variant)
+rs16947,1,Drug Metabolism,2484,0,1,CYP2D6 marker (supporting)
+rs1058164,0,Drug Metabolism,2485,0,0,CYP2D6 copy-number not captured by SNPs (flag as not supported)
+
+rs2069514,1,Drug Metabolism,2500,0,1,NAT2 (duplicate ok)
+rs1799930,1,Drug Metabolism,2501,0,1,NAT2 (duplicate ok)
+rs1799931,1,Drug Metabolism,2502,0,1,NAT2 (duplicate ok)
+rs1041983,1,Drug Metabolism,2503,0,1,NAT2 (duplicate ok)
+
+rs6025,1,Coagulation,2520,1,0,Factor V Leiden (duplicate ok)
+rs1799963,1,Coagulation,2521,1,0,Prothrombin G20210A (duplicate ok)
+rs5985,1,Coagulation,2522,0,1,F13A1 clot stability (already listed later)
+rs1799889,1,Coagulation,2523,0,1,PAI-1 promoter (already listed later)
+rs1137933,1,Coagulation,2524,0,1,F12 contact pathway (already listed later)
+
+rs11591147,0,Lipids,2540,1,0,PCSK9 loss-of-function (often absent on chips)
+rs562556,1,Lipids,2541,0,1,PCSK9 LDL GWAS marker (common)
+rs1367117,1,Lipids,2542,0,1,APOB LDL GWAS (common)
+rs11206510,1,Lipids,2543,0,1,PCSK9 region GWAS (common)
+
+rs7385804,1,Iron / Hematology,2560,0,1,TFR2 iron loading GWAS (you already list later)
+rs855791,1,Iron / Hematology,2561,0,1,TMPRSS6 iron status GWAS (common)
+
+rs3817334,1,Thyroid,2580,0,1,TSHR autoimmune thyroid GWAS (duplicate ok)
+rs1991517,1,Thyroid,2581,0,1,PDE8B TSH regulation (duplicate ok)
+
+rs6746030,1,Pain,2600,0,1,SCN9A pain sensitivity (duplicate ok)
+rs1800498,1,Pain,2601,0,1,DRD2 linked (duplicate ok)
+rs1799971,1,Pain,2602,0,1,OPRM1 opioid response (duplicate ok)
+
+rs7837688,1,Growth,2620,0,1,LCORL height (duplicate ok)
+rs1042725,1,Growth,2621,0,1,HMGA2 height (duplicate ok)
+rs724016,1,Growth,2622,0,1,ZBTB38 height (duplicate ok)
+
+rs470737,1,Mitochondria,2640,0,1,TFAM mitochondrial biogenesis proxy (duplicate ok)
+rs2075650,1,Mitochondria,2641,0,1,TOMM40 proxy (duplicate ok)
+
+rs7439366,1,Pharmacogenetics,2011,1,0,UGT2B7 opioid and valproate metabolism; morphine clearance modifier
+rs2257401,1,Pharmacogenetics,2012,0,1,CYP3A7 adult expression variant; steroid and drug metabolism (subset of adults)
+rs316019,1,Pharmacogenetics,2013,1,0,SLC22A2 (OCT2) renal drug transport; metformin and cisplatin handling
+rs10484555,1,Pharmacogenetics,2014,1,0,HLA-B*15:02 proxy; carbamazepine-induced SJS/TEN risk (ancestry-dependent)
+rs2395029,1,Pharmacogenetics,2015,1,0,HLA-B*58:01 proxy; allopurinol-induced SJS/TEN risk
+rs4076317,1,Lipids,2233,0,1,ANGPTL4 triglyceride regulation proxy; lipid metabolism modifier
+rs35767,1,Aging,2105,0,1,IGF1 promoter variant; IGF-1 levels and growth/frailty trade-off
+rs2413450,1,Iron / Hematology,2146,0,1,HAMP hepcidin regulation proxy; iron homeostasis modifier
+rs2470890,1,Stimulants,62,0,1,CYP1A2 linked marker; caffeine metabolism support variant
+
+COMPUTED_CYP2D6_CNV,1,Computed Traits,1,1,0,Copy-number variation not assessed; ultrarapid/poor metabolizer status cannot be excluded
+COMPUTED_HLA_LIMITATION,1,Computed Traits,2,1,0,HLA alleles inferred from proxies only; clinical HLA typing required for high-risk drugs
+COMPUTED_REPEAT_LIMITATION,1,Computed Traits,3,1,0,Repeat polymorphisms (e.g. UGT1A1*28 TA repeats) not directly measured
+COMPUTED_MONOGENIC_LIMITATION,1,Computed Traits,4,1,0,Rare pathogenic variants not assessed; sequencing required
+COMPUTED_ANALGESIC_RESPONSE,1,Computed Traits,9100,1,0,Predicted opioid and NSAID response variability based on OPRM1; CYP2D6 markers; COMT
+COMPUTED_ANTIDEPRESSANT_RESPONSE,1,Computed Traits,9101,1,0,Predicted SSRI/TCA response and side-effect risk based on CYP2C19; CYP2D6; HTR2A
+COMPUTED_ANTICOAGULATION_SENSITIVITY,1,Computed Traits,9102,1,0,Warfarin and vitamin-K antagonist sensitivity based on VKORC1; CYP2C9; CYP4F2
+COMPUTED_STATIN_MYOPATHY_RISK,1,Computed Traits,9103,1,0,Statin muscle toxicity risk integrating SLCO1B1; ABCG2; transporter modifiers
+COMPUTED_CLOTTING_BALANCE,1,Computed Traits,9200,1,0,Net clotting tendency integrating F5; F2; F13A1; PAI-1 and endothelial markers
+COMPUTED_VASCULAR_TONE_PROFILE,1,Computed Traits,9201,1,0,Endothelial and blood-pressure regulation bias based on NOS3; AGTR1; EDN1; FGF5
+COMPUTED_LIVER_CLEARANCE_CAPACITY,1,Computed Traits,9300,1,0,Predicted hepatic clearance efficiency based on PNPLA3; TM6SF2; UGT1A1; CYP variants
+COMPUTED_DRUG_INDUCED_LIVER_RISK,1,Computed Traits,9301,1,0,Relative susceptibility to medication-related liver injury
+COMPUTED_IRON_REGULATION_BIAS,1,Computed Traits,9400,1,0,Iron absorption and regulation bias integrating HFE; TMPRSS6; TFR2; TF
+COMPUTED_IMMUNE_RESPONSE_STYLE,1,Computed Traits,9500,1,0,Immune response bias toward autoimmunity vs tolerance based on cytokine and signaling variants
+COMPUTED_INFLAMMATORY_SETPOINT,1,Computed Traits,9501,1,0,Baseline inflammatory tone inferred from CRP; IL6; TNF; IL1 variants
+COMPUTED_STRESS_NEUROCHEMISTRY,1,Computed Traits,9600,1,0,Catecholamine and neurotrophin handling under stress based on COMT; BDNF; ADRB2
+COMPUTED_PAIN_SENSITIVITY_PROFILE,1,Computed Traits,9601,1,0,Pain perception and opioid response variability based on OPRM1; SCN9A; COMT
+COMPUTED_AGING_PATHWAY_BIAS,1,Computed Traits,9700,1,0,Predominant aging pathway (inflammatory vs metabolic) inferred from TERT; FOXO3; inflammatory markers
+COMPUTED_CYP2D6_BASIC,1,Computed Traits,9800,1,0,Basic CYP2D6 activity inferred from rs3892097 (*4); rs1065852 (*10); rs16947 support; CNV not assessed
+COMPUTED_THIOPURINE_TOXICITY,1,Computed Traits,9801,1,0,Thiopurine toxicity risk inferred from TPMT rs1142345 and NUDT15 rs116855232
+COMPUTED_FLUOROPYRIMIDINE_TOXICITY,1,Computed Traits,9802,1,0,5-FU/capecitabine toxicity risk inferred from DPYD rs67376798
+COMPUTED_IRINOTECAN_NEUTROPENIA_RISK,1,Computed Traits,9803,1,0,Irinotecan toxicity proxy inferred from UGT1A1 rs8175347; rs4148323
+COMPUTED_HLA_SJS_TEN_RISK,1,Computed Traits,9804,1,0,SJS/TEN risk inferred from HLA-B*58:01 proxy rs9263726 and HLA-B*57:01 proxy rs2395029
+COMPUTED_G6PD_DEFICIENCY_ALERT,1,Computed Traits,9805,1,0,G6PD deficiency risk inferred from rs1050828; rs1050829 (X-linked)
+COMPUTED_ANALGESIC_RESPONSE,1,Computed Traits,9806,1,0,Predicted opioid and pain-response variability based on OPRM1 rs1799971; COMT rs4680; SCN9A rs6746030
+COMPUTED_ANTIDEPRESSANT_RESPONSE,1,Computed Traits,9807,1,0,SSRI/TCA response and side-effect risk inferred from CYP2C19 rs4244285; rs4986893; rs12248560; HTR2A rs6311; rs6313
+COMPUTED_STATIN_MYOPATHY_STACK,1,Computed Traits,9808,1,0,Statin myopathy risk integrating SLCO1B1 rs4149056; ABCG2 rs2231142; ABCB1 rs1045642
+COMPUTED_ANTICOAGULATION_SENSITIVITY,1,Computed Traits,9809,1,0,Warfarin sensitivity inferred from VKORC1 rs9923231; CYP2C9 rs1799853; rs1057910; CYP4F2 rs2108622
+COMPUTED_CLOTTING_BALANCE,1,Computed Traits,9810,1,0,Net clotting tendency inferred from F5 rs6025; F2 rs1799963; F13A1 rs5985; PAI-1 rs1799889
+COMPUTED_LIVER_CLEARANCE_CAPACITY,1,Computed Traits,9811,1,0,Hepatic clearance bias inferred from PNPLA3 rs738409; TM6SF2 rs58542926; UGT1A1 rs887829; CYP variants
+COMPUTED_DRUG_INDUCED_LIVER_RISK,1,Computed Traits,9812,1,0,Relative drug-induced liver injury susceptibility inferred from PNPLA3; TM6SF2; oxidative-stress variants
+COMPUTED_IRON_REGULATION_BIAS,1,Computed Traits,9813,1,0,Iron absorption and loading bias inferred from HFE rs1800562; rs1799945; TMPRSS6 rs855791; TFR2 rs7385804
+COMPUTED_INFLAMMATORY_SETPOINT,1,Computed Traits,9814,1,0,Baseline inflammatory tone inferred from CRP rs1205; IL6 rs1800795; TNF rs1800629; IL1B rs16944
+COMPUTED_IMMUNE_RESPONSE_STYLE,1,Computed Traits,9815,1,0,Immune response bias toward autoimmunity vs tolerance inferred from PTPN22; IL2RA; IL7R; IL10
+COMPUTED_STRESS_NEUROCHEMISTRY,1,Computed Traits,9816,1,0,Catecholamine and stress-response handling inferred from COMT rs4680; BDNF rs6265; ADRB2 rs1042713
+COMPUTED_PAIN_SENSITIVITY_PROFILE,1,Computed Traits,9817,1,0,Pain sensitivity and opioid response variability inferred from SCN9A; OPRM1; COMT
+COMPUTED_AGING_PATHWAY_BIAS,1,Computed Traits,9818,1,0,Predominant aging pathway inferred from TERT rs2736100; FOXO3 rs1925666; inflammatory markers
+
+rs699,1,Blood Pressure / RAAS,3000,0,1,AGT M235T (RAAS/angiotensinogen); common BP/HTN signal
+rs4343,1,Blood Pressure / RAAS,3001,0,1,ACE intronic tag (often tracks ACE I/D); BP/RAAS proxy
+rs13181,1,DNA Repair,3002,0,1,ERCC2/XPD DNA repair variant; modest repair/UV damage susceptibility proxy
+rs17580,1,Respiratory,3003,0,1,SERPINA1 (A1AT) marker; COPD/lung risk signal depends on context
+rs25487,1,DNA Repair,3004,0,1,XRCC1 DNA repair marker; modest repair efficiency proxy
+rs234706,1,Coagulation,3005,0,1,F7 region marker; clotting factor pathway proxy (small effect)
+rs492602,1,Inflammation,3006,0,1,Inflammation-related GWAS marker; use mainly for computed inflammation bias
+rs505922,1,Hematology,3007,0,1,ABO blood group tag; thrombosis/CV and infection-susceptibility associations (context-dependent)
+rs601338,1,Digestive,3008,0,0,FUT2 secretor status; gut/microbiome & infection susceptibility marker
+rs628031,1,Drug Transport,3009,0,1,SLC22A1 (OCT1) transport marker; metformin/drug transport variability (modest)
+rs699947,1,Vascular,3010,0,1,VEGFA promoter tag; angiogenesis/vascular signaling proxy (small effect)
+rs717620,1,Drug Metabolism,3011,0,1,ABCC2 (MRP2) transporter marker; bilirubin/drug clearance modifier
+rs780094,1,Metabolism,3012,0,1,GCKR metabolic marker; TG/glucose handling (polygenic; best in summaries)
+rs861539,1,DNA Repair,3013,0,1,XRCC3 repair marker; modest DNA double-strand break repair proxy
+rs887829,1,Drug Metabolism,3014,1,0,UGT1A1 bilirubin/drug glucuronidation marker; hyperbilirubinemia sensitivity proxy
+rs944289,1,Thyroid,3015,0,1,Thyroid cancer/locus GWAS marker (common tag; small effect)
+rs965513,1,Thyroid,3016,0,1,FOXE1 thyroid locus tag; thyroid function/cancer GWAS signal (small effect)
+
+rs1050828,1,Pharmacogenetics,3017,1,0,G6PD deficiency marker; oxidative-drug hemolysis risk (ancestry-dependent)
+rs1050829,1,Pharmacogenetics,3018,1,0,G6PD linked marker; supports G6PD risk inference (ancestry-dependent)
+rs1052133,1,DNA Repair,3019,0,1,OGG1 oxidative DNA damage repair marker; modest base-excision repair proxy
+rs1061170,1,Vision,3020,1,0,CFH Y402H; AMD risk marker (stronger than typical GWAS tags)
+rs1061235,1,Vision,3021,0,1,Complement/AMD-linked marker; supportive tag (chip-dependent utility)
+rs1111875,1,Metabolism,3022,0,1,HHEX locus T2D GWAS marker; modest glucose-risk signal
+rs1128501,1,Drug Transport,3023,0,1,ABCB1 transporter marker; supportive (often combined with 1045642/1128503)
+rs1129038,1,Traits,3024,0,1,HERC2 regulatory tag; mostly pigmentation-related (keep summary_only if you don’t care)
+rs1137101,1,Metabolism,3025,0,1,LEPR marker; appetite/weight regulation signal (small effect)
+rs1138272,1,Detox,3026,0,1,GSTM3/GST cluster marker; detox/oxidative handling proxy (weak alone)
+rs1142345,1,Pharmacogenetics,3027,1,0,TPMT activity marker; thiopurine toxicity risk modifier (important clinically)
+rs1169288,1,Liver / Metabolism,3028,0,1,HNF1A locus marker; metabolic/liver enzyme & diabetes-related signal (polygenic)
+rs1447295,1,Cancer GWAS,3029,0,1,8q24 cancer locus tag; prostate/other cancer GWAS signal (small effect)
+rs1495741,1,Detoxification,3030,0,1,NAT2 acetylation tag; helps infer NAT2 slow/fast trend (needs multiple markers ideally)
+
+rs1799793,1,DNA Repair,3031,0,1,ERCC2/XPD marker; DNA repair capacity proxy (modest)
+rs1799836,1,Neurobiology,3032,0,1,Neurotransmitter pathway tag; small-effect behavioral/neuro signal
+rs1799983,1,Vascular,3033,0,1,NOS3 (eNOS) Glu298Asp; endothelial/NO signaling proxy
+rs1800460,1,Inflammation,3034,0,1,TGFB1 region marker; immune regulation/fibrosis proxy (small effect)
+rs1800462,1,Inflammation,3035,0,1,TGFB1 linked marker; supportive tag (small effect)
+rs1800587,1,Inflammation,3036,0,1,IL1A region marker; inflammation setpoint proxy
+rs1800590,1,Coagulation,3037,0,1,SERPINE1 (PAI-1) tag; fibrinolysis/clot balance proxy
+rs1800620,1,Inflammation,3038,0,1,IL1A/IL1 region tag; inflammatory tone proxy (weak alone)
+rs1800796,1,Inflammation,3039,0,1,IL6 promoter tag; inflammatory responsiveness proxy
+rs1800872,1,Inflammation,3040,0,1,IL10 promoter tag; anti-inflammatory signaling proxy
+rs1800896,1,Inflammation,3041,0,1,IL10 promoter tag; anti-inflammatory signaling proxy (common)
+rs1800975,1,DNA Repair,3042,0,1,XPA DNA repair marker; modest nucleotide-excision repair proxy
+rs1801198,1,Bone / Calcium,3043,0,1,OPG/TNFRSF11B marker; bone density/calcification proxy
+rs1801252,1,Cardiac / Beta-adrenergic,3044,0,1,ADRB1 Ser49Gly; heart-rate/beta-blocker response signal (context-dependent)
+rs1801253,1,Cardiac / Beta-adrenergic,3045,0,1,ADRB1 Arg389Gly; beta-blocker response/cardiac signaling marker
+rs1801272,1,Metabolism,3046,0,1,IRS1/insulin signaling region tag; modest insulin-resistance proxy
+rs1805010,1,Immune,3047,0,1,IL4R immune signaling marker; allergy/asthma-related signal (small effect)
+
+rs2066865,1,Coagulation,3048,0,1,FGG marker; clot structure/thrombosis GWAS signal (modest)
+rs2067474,1,Inflammation,3049,0,1,CRP/immune-related tag; supportive inflammation marker (small effect)
+rs2073658,1,Drug Transport,3050,0,1,Renal transporter-related tag; drug clearance modifier (use in computed renal clearance)
+rs2228001,1,DNA Repair,3051,0,1,XPC DNA repair marker; UV/DNA repair proxy (modest)
+rs2228145,1,Inflammation,3052,0,1,IL6R shedding marker; inflammatory signaling bias proxy (useful for computed inflammation)
+rs2235015,1,Inflammation,3053,0,1,Immune/inflammation GWAS marker; best used in computed immune bias
+rs2237892,1,Metabolism,3054,0,1,KCNQ1 T2D GWAS marker; modest glucose-risk signal
+rs2244613,1,Coagulation,3055,0,1,Coagulation GWAS tag; modest clotting/bleed balance signal
+rs2289669,1,Drug Transport,3056,0,1,SLC47A1 (MATE1) transporter marker; metformin/drug renal clearance modifier
+rs2296545,1,Blood Pressure,3057,0,1,Renal/BP-related GWAS marker; small effect
+rs2304256,1,Immune,3058,0,1,Immune signaling tag; best used in computed immune bias
+rs2802292,1,Aging,3059,0,1,FOXO3 longevity marker; small but classic longevity GWAS signal
+rs3184504,1,Immune / Cardiovascular,3060,0,1,SH2B3 locus tag; immune/BP/CV GWAS signal (polygenic)
+
+rs3758391,1,Neurobiology,3061,0,1,Neurotrophin-related tag; small effect (best in computed neuro/stress)
+rs3793784,1,Detoxification,3062,0,1,Detox/oxidative-related GWAS marker; weak alone
+rs3918290,1,Coagulation,3063,0,1,Coagulation/fibrinolysis-related tag; small effect
+rs4148323,1,Drug Metabolism,3064,0,1,UGT1A1 linked marker; bilirubin/drug glucuronidation support tag
+rs4939827,1,Cancer GWAS,3065,0,1,SMAD7 colorectal cancer GWAS marker (risk tag; modest effect)
+rs7574865,1,Autoimmunity,3066,0,1,STAT4 autoimmunity GWAS marker; immune bias signal
+rs8175347,1,Drug Metabolism,3067,1,0,UGT1A1*28 proxy (TA-repeat tag); hyperbilirubinemia/drug handling risk proxy
+rs8176719,1,Hematology,3068,0,1,ABO blood group tag (O allele marker); thrombosis/infection associations (context-dependent)
+rs9263726,1,Pharmacogenetics,3069,1,0,HLA-B*58:01 proxy; allopurinol SJS/TEN risk marker (ancestry/context matters)
+rs9934438,1,Drug Metabolism,3070,0,1,VKORC1 linked tag; anticoagulation dose sensitivity support marker
+
+rs10490924,1,Vision,3071,1,0,ARMS2 AMD risk marker; macular degeneration susceptibility
+rs10936599,1,Aging,3072,0,1,TERC telomere-length GWAS marker; aging biology proxy (small effect)
+rs10993994,1,Cancer GWAS,3073,0,1,MSMB prostate cancer GWAS marker; modest effect
+rs11209026,1,Autoimmunity,3074,0,1,IL23R autoimmunity GWAS marker; immune bias signal
+rs11568626,1,Metabolism,3075,0,1,Metabolic GWAS tag; modest effect (use in computed metabolic risk)
+rs11708067,1,Metabolism,3076,0,1,ADCY5 T2D GWAS marker; modest glucose-risk signal
+rs12041331,1,Hematology / Platelets,3077,0,1,Platelet function GWAS marker; thrombosis/bleed balance proxy (small effect)
+rs12203592,1,Skin Cancer Risk,3078,0,1,IRF4 tag; skin cancer/UV sensitivity associations (context-dependent)
+rs12356193,1,Aging,3079,0,1,TERC region tag; telomere length proxy (small effect)
+rs12608932,1,Immune,3080,0,1,Immune GWAS marker; best used in computed immune bias
+rs12709502,1,Immune,3081,0,1,Immune signaling GWAS marker; small effect
+rs12720356,1,Autoimmunity,3082,0,1,Autoimmunity GWAS marker; immune bias signal
+rs12777823,1,Pharmacogenetics,3083,0,1,Warfarin dose GWAS marker (not VKORC1/CYP2C9); ancestry-dependent utility
+rs12917707,1,Kidney,3084,0,1,UMOD kidney disease GWAS marker; CKD risk tag (modest)
+rs17319721,1,Blood Pressure,3085,0,1,Hypertension GWAS marker; small effect
+rs17782313,1,Metabolism,3086,0,1,MC4R region obesity/appetite GWAS tag; modest effect
+rs28371725,1,Drug Metabolism,3087,0,1,CYP2D6 region tag; incomplete without CNV/star calling
+rs28399499,1,Drug Metabolism,3088,0,1,CYP2D6 region tag; incomplete without CNV/star calling
+rs28929474,1,Respiratory / Liver,3089,1,0,SERPINA1 Pi*Z (A1AT deficiency) marker; COPD/liver disease risk
+rs33930165,1,Hematology,3090,0,1,HBB-related tag; hemoglobin/hematology GWAS signal (context-dependent)
+rs35599367,1,Drug Metabolism,3091,0,1,CYP3A4 expression tag (*22); drug exposure modifier (modest but real)
+rs55886062,1,Immune,3092,0,1,Immune GWAS marker; small effect
+rs67376798,1,Pharmacogenetics,3093,1,0,DPYD toxicity marker; fluoropyrimidine (5-FU/capecitabine) severe toxicity risk
+rs75017182,1,Drug Metabolism,3094,0,1,CYP2A6 reduced activity tag; nicotine metabolism/smoking behavior modifier
+rs116855232,1,Pharmacogenetics,3095,1,0,NUDT15 toxicity marker; thiopurine intolerance/myelosuppression risk (important)
+

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+
+# Personal DNA inputs + generated outputs
+dna/
+reports/
+summaries/
+

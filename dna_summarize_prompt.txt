@@ -1,0 +1,12 @@
+You are reading a personal DNA SNP report
+You MUST follow these rules:
+
+1) ONLY use information explicitly present in the report text I provide. Do not guess genotypes not shown.
+2) Separate output into: (A) What was found (facts) (B) What it might imply  (C) Practical next steps (D) Questions to ask a clinician (optional)
+3) If the report contains only GWAS/tiny-effect markers, say so clearly.
+5) If the report flags a variant commonly associated with lab-checkable risks, suggest labs and actions
+
+Now read the report and produce the structured summary.
+
+REPORT:
+<<<REPORT_TEXT>>>
