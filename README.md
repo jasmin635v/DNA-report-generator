@@ -56,3 +56,15 @@ By default it summarizes the newest `reports/**/dna_report__*.txt` and writes:
 - `python -m dna_report build`
 - `python -m dna_report summarize`
 - `python -m dna_report warmup`
+
+## GitHub Pages (browser-only)
+
+This repo includes a static Pages site under `docs/` that runs the report locally in the browser using Pyodide.
+
+1. In GitHub, open Settings -> Pages.
+2. Set Source to the main branch and `/docs` folder.
+3. Visit the Pages URL and drag/drop your AncestryDNA `.txt` file.
+
+Notes:
+- The report runs locally in your browser; the DNA file is not uploaded.
+- If you update `dna_report` or the CSVs, re-copy them into `docs/py/dna_report/` and `docs/`.

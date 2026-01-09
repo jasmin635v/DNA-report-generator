@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DNA Report Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/pyodide/v0.24.1/full/pyodide.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="glow glow-1" aria-hidden="true"></div>
+  <div class="glow glow-2" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">Local-only DNA report</p>
+      <h1>Drop your AncestryDNA raw file</h1>
+      <p class="sub">Generate the report entirely in your browser using Pyodide. Nothing is uploaded.</p>
+    </header>
+
+    <section class="panel">
+      <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Upload DNA text file">
+        <div class="drop-content">
+          <div class="drop-title">Drag and drop your .txt file</div>
+          <div class="drop-or">or</div>
+          <button id="chooseButton" class="primary" type="button">Choose a file</button>
+          <input id="fileInput" type="file" accept=".txt,text/plain" hidden />
+          <div id="fileMeta" class="file-meta">No file selected yet.</div>
+        </div>
+      </div>
+
+      <div id="status" class="status" data-state="loading">Loading Python runtime...</div>
+
+      <div class="actions">
+        <a id="downloadLink" class="download disabled" href="#" download aria-disabled="true">Download report</a>
+      </div>
+
+      <p class="privacy">Runs locally in your browser. Your DNA file never leaves this device.</p>
+    </section>
+
+    <section class="output">
+      <div class="output-header">
+        <h2>Report output</h2>
+        <span id="reportMeta" class="report-meta"></span>
+      </div>
+      <pre id="output" class="output-box">Upload a file to generate the report.</pre>
+    </section>
+  </main>
+</body>
+</html>
